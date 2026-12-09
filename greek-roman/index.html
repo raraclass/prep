@@ -1,34 +1,206 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>그리스 로마의 신들을 곧 직접 만나요</title><meta name="claude:search" content="국립중앙박물관 그리스로마 역사탐험대 수업에 가기 전에 보는 휴대폰용 예습 페이지예요. 위쪽 세로 영상을 보고, 질문마다 힌트를 눌러 펼쳐요. 황토색과 아이보리색의 질문 카드 모양이에요."><meta name="description" content="국립중앙박물관 그리스로마 역사탐험대 · 조각들은 어떤 이야기를 들려줄까요?"><meta property="og:title" content="그리스 로마의 신들을 곧 직접 만나요"><meta property="og:description" content="국립중앙박물관 그리스로마 역사탐험대 · 조각들은 어떤 이야기를 들려줄까요?">
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#FFF8EA">
+<title>그리스 로마의 신들을 곧 직접 만나요</title><meta name="claude:search" content="국립중앙박물관 그리스로마 역사탐험대 수업에 가기 전에 보는 휴대폰용 예습 페이지예요. 첫 화면에서 영상이나 카드 중 하나를 골라 들어가고, 끝나면 다른 쪽으로 넘어가요. 아이보리 바탕에 두 문, 안쪽은 어두운 화면이에요."><meta name="description" content="국립중앙박물관 그리스로마 역사탐험대 · 조각들은 어떤 이야기를 들려줄까요?"><meta property="og:title" content="그리스 로마의 신들을 곧 직접 만나요"><meta property="og:description" content="국립중앙박물관 그리스로마 역사탐험대 · 조각들은 어떤 이야기를 들려줄까요?">
+<!-- 예습 페이지 틀. make_prep.py html 이 %%이름%% 자리를 채워요.
+     2026-12-09 사용자: 첫 화면에 영상·카드 두 문, 들어가면 하나만 보이게, 끝에서 반대쪽 문으로('카드로 보기'/'영상으로 보기'), 소리·멈춤 단추는 몰입을 깨지 않게 -->
 <style>
-/* VOICE 다정하고 또렷하게 · IDEA 박물관에서 온 질문 카드 · PICTURE 예습 영상이 첫 화면 · COLOUR 황토·아이보리·짙은 갈색, TYPE 잘난체 + 기본 고딕 · LAYOUT 휴대폰 한 줄 */
+/* VOICE 다정하고 또렷하게 · IDEA 박물관 가기 전 두 갈래 문 · PICTURE 첫 화면은 두 문, 들어가면 영상이나 카드 하나만 꽉 차게 · COLOUR 아이보리·짙은 갈색·주황, 안쪽은 어두운 극장 · TYPE 잘난체 + 기본 고딕 · LAYOUT 휴대폰 한 화면 */
 @font-face{font-family:Jalnan;src:url(jalnan.ttf);font-display:swap}
-:root{color-scheme:light}*{box-sizing:border-box;margin:0;min-width:0}
-body{background:#FFF8EA;color:#3B2A1E;font:17px/1.6 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-x:clip}
-main{max-width:520px;margin:0 auto;background:#FFF8EA}img,video{display:block;width:100%}
-h1,h2,h3{font-family:Jalnan,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-weight:400;line-height:1.22;letter-spacing:-.02em;text-wrap:balance}em{font-style:normal;color:#C4551F}
-.v{position:relative;background:#28190f}.v video{aspect-ratio:9/16}.v button{position:absolute;right:14px;top:14px;min-width:92px;height:46px;border:0;border-radius:23px;background:rgba(255,248,234,.94);color:#3B2A1E;font:700 16px/1 inherit;font-family:inherit;cursor:pointer}.v .snd{right:auto;left:14px}.v .hint{top:auto;right:auto;left:50%;bottom:11.5%;transform:translateX(-50%);min-width:0;height:36px;padding:0 15px 0 12px;border-radius:18px;background:rgba(30,20,12,.68);color:#fff;font-size:15px;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:6px;transition:opacity .35s}.v .hint.off{opacity:0;pointer-events:none}
-button:focus-visible,summary:focus-visible{outline:3px solid #C4551F;outline-offset:3px}
-.in{padding:34px 20px 8px}h1{font-size:34px}.in p{margin-top:10px}.in .e{margin:0 0 6px;font-weight:700;font-size:18px;color:#7A5238}
-.q{margin:26px 16px 0;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 2px 14px rgba(90,55,25,.12)}
-.q .b{display:inline-block;background:#D2622A;color:#fff;font-weight:700;font-size:15px;line-height:1;padding:9px 15px;border-radius:20px}.q .t{padding:18px 20px 22px}.q h2{font-size:25px;margin:12px 0 8px}.q .s{margin-top:14px;font-weight:700;color:#7A5238}.q .s+h2{margin-top:4px}
-summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"";display:inline-block;width:8px;height:8px;margin:0 0 4px 10px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-1px}
-.h{margin-top:16px}.h>summary{background:#FFD97A;border-radius:16px;padding:13px 16px;text-align:center;font-weight:700;font-size:18px}.h[open]>summary{border-radius:16px 16px 0 0}
-.h .c{background:#F7E7CC;border-radius:0 0 16px 16px;padding:16px}.h .c>img{border-radius:12px;margin-bottom:14px}.h h3{font-size:23px;margin-top:4px}
-.m{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:15px}.m img{width:42px;height:42px;border-radius:50%}
-.o{margin-top:44px;background:#CB5B25;color:#fff;padding:40px 16px 44px;text-align:center}.o h2{font-size:30px}.o p{display:inline-block;background:#FFF8EA;color:#3B2A1E;border-radius:26px;padding:12px 20px;font-weight:700;font-size:17px;line-height:1.45;margin-top:26px;text-wrap:balance}
-.o ul{list-style:none;padding:0;margin-top:24px;display:flex;flex-wrap:wrap;justify-content:center;gap:20px 10px}.o li{width:30%;font-weight:700;font-size:15px;line-height:1.35}.o li img{border-radius:50%;border:4px solid #FFF8EA;margin-bottom:8px}
-.p{margin:34px 16px 0;background:#fff;border-radius:20px;box-shadow:0 2px 14px rgba(90,55,25,.12)}.p>summary{padding:19px 20px;font-weight:700;font-size:18px}.p div{padding:0 20px 6px}dt{font-weight:700;margin-top:12px}dd{margin:2px 0 14px}
-footer{padding:34px 20px 52px;text-align:center;font-size:14px;color:#6E5645}footer img{width:150px;margin:0 auto 14px}
-</style><meta property="og:image" content="https://raraclass.github.io/prep/greek-roman/poster.jpg"><script async src="https://www.googletagmanager.com/gtag/js?id=G-79ELNDPFF3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"granted"});gtag("set","allow_google_signals",false);gtag("set","allow_ad_personalization_signals",false);gtag("config","G-79ELNDPFF3",{content_group:"예습"});</script></head><body><main>
-<div class="v"><video src="prep.mp4" poster="poster.jpg" autoplay muted loop playsinline data-cover="4.4" aria-label="그리스 로마의 신들을 곧 직접 만나요 영상"></video><button type="button" class="snd">소리 켜기</button><button type="button" class="hint"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>휴대폰 소리를 켜고 들어보세요</button><button type="button" class="pl">잠깐 멈춤</button></div>
-<section class="in"><h1>그리스 로마의 신들을<br><em>곧 직접 만나요</em></h1><p>조각들은 어떤 이야기를 들려줄까요? 질문을 보며 자유롭게 상상해 보세요. 정답은 수업에서 선생님과 함께 알아봐요.</p><p>영상을 누르면 음악과 함께 처음부터 나와요.</p></section>
-<article class="q"><img src="q1.jpg" alt="" loading="lazy"><div class="t"><span class="b">질문 1</span><p class="s">먼 옛날 그리스 사람들은 신들의 이야기를 즐겨 들었어요.</p><h2>옛날 사람들은 왜 신들의<br><em>이야기</em>를 만들었을까요?</h2><details class="h"><summary>힌트 보기</summary><div class="c"><img src="h1.jpg" alt="" loading="lazy"><p>번개가 쳐도 왜 그런지 알 수 없었어요.</p><h3>그 까닭을<br><em>누구에게서</em> 찾았을까요?</h3><div class="m"><img src="o1.jpg" alt=""><span>박물관에서 만나요 · <b>제우스 청동상</b></span></div></div></details></div></article>
-<article class="q"><img src="q2.jpg" alt="" loading="lazy"><div class="t"><span class="b">질문 2</span><p class="s">그렇게 태어난 신들은 이야기 속에서 자주 다퉜어요.</p><h2>신인데 왜 <em>사람처럼</em><br>싸우고 질투할까요?</h2><details class="h"><summary>힌트 보기</summary><div class="c"><img src="h2.jpg" alt="" loading="lazy"><p>신들의 조각은 사람과 똑같이 생겼어요.</p><h3><em>누구를</em> 보고<br>신을 상상했을까요?</h3><div class="m"><img src="o2.jpg" alt=""><span>박물관에서 만나요 · <b>신들의 조각</b></span></div></div></details></div></article>
-<article class="q"><img src="q3.jpg" alt="" loading="lazy"><div class="t"><span class="b">질문 3</span><p class="s">세월이 흘러, 로마가 신들의 나라 그리스를 이겼어요.</p><h2>전쟁에서 이긴 로마는 왜<br><em>진 나라</em>를 따라 했을까요?</h2><details class="h"><summary>힌트 보기</summary><div class="c"><img src="h3.jpg" alt="" loading="lazy"><p>로마는 그리스의 신들을 받아들였어요.</p><h3>이긴 나라가 <em>모든 것</em>에서<br>더 뛰어날까요?</h3><div class="m"><img src="o3.jpg" alt=""><span>박물관에서 만나요 · <b>로마에서 만든 신들의 조각</b></span></div></div></details></div></article>
-<article class="q"><img src="q4.jpg" alt="" loading="lazy"><div class="t"><span class="b">질문 4</span><p class="s">신을 조각하던 로마 사람들은 지도자 카이사르도 조각했어요.</p><h2>백성이 좋아하던 지도자를<br>귀족들은 왜 <em>미워했을까요?</em></h2><details class="h"><summary>힌트 보기</summary><div class="c"><img src="h4.jpg" alt="" loading="lazy"><p>카이사르는 평민을 돕는 일을 많이 했어요.</p><h3>그러자 <em>귀족들의 힘</em>은<br>어떻게 됐을까요?</h3><div class="m"><img src="o4.jpg" alt=""><span>박물관에서 만나요 · <b>카이사르 초상</b></span></div></div></details></div></article>
-<article class="q"><img src="q5.jpg" alt="" loading="lazy"><div class="t"><span class="b">질문 5</span><p class="s">카이사르는 세상을 떠났지만 얼굴은 조각으로 남았어요.</p><h2>세상을 떠난 사람을<br>왜 <em>조각</em>으로 남겼을까요?</h2><details class="h"><summary>힌트 보기</summary><div class="c"><img src="h5.jpg" alt="" loading="lazy"><p>보드게임을 하는 모습을 새긴 것도 있어요.</p><h3>가족은 <em>무엇을</em><br>기억하고 싶었을까요?</h3><div class="m"><img src="o5.jpg" alt=""><span>박물관에서 만나요 · <b>&#x27;보드게임의 고수&#x27; 유골함</b></span></div></div></details></div></article>
-<section class="o"><h2>박물관에 가면<br>꼭 한번 찾아보기로 해요</h2><ul><li><img src="o1.jpg" alt="">제우스 청동상</li><li><img src="o2.jpg" alt="">신들의 조각</li><li><img src="o3.jpg" alt="">로마에서 만든 신들의 조각</li><li><img src="o4.jpg" alt="">카이사르 초상</li><li><img src="o5.jpg" alt="">&#x27;보드게임의 고수&#x27; 유골함</li></ul><p>정답도, 더 많은 유물도 선생님과 함께 만나요</p></section>
-<details class="p"><summary>부모님을 위한 배경지식</summary><div><dl><dt>신들의 이야기, 신화</dt><dd>이해하기 어려운 일을 신들의 이야기로 설명했어요. 신들은 사람처럼 싸우고 사랑해요.</dd><dt>그리스를 따라 한 로마</dt><dd>기원전 2세기에 로마가 그리스를 점령했어요. 그리스의 조각이 훌륭해서 로마로 가져가고 똑같이 만들었어요.</dd><dt>카이사르와 유골함</dt><dd>카이사르는 로마의 장군이에요. 기원전 44년 원로원에서 목숨을 잃었어요. 로마 사람들은 떠난 가족을 유골함과 묘비의 조각으로 기억했어요.</dd></dl><p style="padding-bottom:16px"><b>자세한 이야기는 수업에서 들려드려요</b></p></div></details>
-<footer><img src="logo.png" alt="라라클래스">국립중앙박물관 그리스로마 역사탐험대<br>🎨 일부 장면은 AI로 만든 장면이에요</footer></main>
-<script>{const v=document.querySelector("video"),b=document.querySelector(".v .pl"),m=document.querySelector(".v .snd"),send=(n,p)=>{try{window.gtag&&gtag("event",n,p||{})}catch(e){}};let heard=!m,done=!1,auto=!1;const say=()=>{b.textContent=v.ended?"다시 보기":v.paused?(v.currentTime>.5?"이어 보기":"영상 보기"):"잠깐 멈춤";m&&(m.textContent=v.muted?"소리 켜기":"소리 끄기");tip()},t=document.querySelector(".v .hint"),cv=+v.dataset.cover||4.4,tip=()=>t&&t.classList.toggle("off",heard||!v.muted||v.currentTime>=cv),go=()=>{auto=!1;v.paused?v.play().catch(()=>{}):v.pause()},on=()=>{heard||(heard=!0,v.currentTime=0,send("prep_sound_on"));v.muted=!1;v.loop=!1;auto=!1;v.play().catch(()=>{});say()};["play","pause","ended","volumechange"].forEach(e=>v.addEventListener(e,say));v.addEventListener("click",()=>m&&v.muted?on():go());b.addEventListener("click",go);t&&t.addEventListener("click",on);m&&m.addEventListener("click",()=>{v.muted?on():(v.muted=!0,say())});v.addEventListener("timeupdate",()=>{tip();!done&&v.duration&&v.currentTime>=v.duration*.95&&(done=!0,send("prep_complete"))});document.querySelectorAll("details.h").forEach((d,i)=>{let s=!1;d.addEventListener("toggle",()=>{d.open&&!s&&(s=!0,send("prep_hint_open",{q:i+1}))})});"IntersectionObserver"in window&&new IntersectionObserver(es=>es.forEach(x=>{x.intersectionRatio<.3?v.paused||(auto=!0,v.pause()):auto&&(auto=!1,v.play().catch(()=>{}))}),{threshold:[0,.3,.6]}).observe(v);say()}</script></body></html>
+:root{color-scheme:light;--bg:#FFF8EA;--ink:#3B2A1E;--brown:#7A5238;--mute:#8A6A52;--accent:#C4551F;--tan:#F7E7CC;--yellow:#FFD97A;--dark:#1B120C}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+html.lock,html.lock body{overflow:hidden}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0;-webkit-user-select:none;user-select:none}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,.gl,.pri{font-family:Jalnan,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-weight:400}
+em{font-style:normal;color:var(--accent)}
+svg{display:block}
+
+/* 첫 화면: 두 문 */
+.home{max-width:520px;margin:0 auto;padding:calc(32px + env(safe-area-inset-top)) 18px 0}
+.eye{font-weight:700;font-size:16px;color:var(--brown)}
+h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin-top:4px;text-wrap:balance}
+.sub{margin-top:12px}
+.gates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.gate{display:block;width:100%;text-align:left;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 2px 14px rgba(90,55,25,.14);transition:transform .15s}
+.gate:active{transform:scale(.97)}
+.gate>span{display:block}
+.th{position:relative;aspect-ratio:3/4;overflow:hidden;background:#20160f}
+.th>img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;display:grid;place-items:center;background:rgba(20,13,8,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.play svg{width:26px;height:26px;margin-left:3px}
+.chip{position:absolute;right:8px;bottom:8px;background:rgba(20,13,8,.66);color:#fff;font-size:12.5px;font-weight:700;line-height:1;padding:6px 8px;border-radius:9px;font-variant-numeric:tabular-nums}
+.stack{background:var(--tan)}
+.stack>img{position:absolute;width:70%;height:auto;left:15%;top:13%;border-radius:7px;box-shadow:0 6px 16px rgba(70,40,15,.28)}
+.stack>img:first-child{transform:rotate(7deg) translate(9%,5%)}
+.stack>img:nth-child(2){transform:rotate(-5deg) translate(-6%,-1%)}
+.gt{padding:12px 14px 15px}
+.gl{font-size:19px;line-height:1.25;display:flex;align-items:center;gap:3px}
+.gl svg{width:18px;height:18px;flex:none;color:var(--accent)}
+.gm{display:block;font-size:13.5px;color:var(--mute);margin-top:3px;line-height:1.35}
+footer{padding:34px 0 calc(44px + env(safe-area-inset-bottom));text-align:center;font-size:14px;color:#6E5645}
+footer img{width:140px;margin:0 auto 12px}
+
+/* 들어간 화면 (어두운 극장) */
+.view{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;background:#000;color:#FFF3E0}
+.view[hidden]{display:none}
+.ib{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.26);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);color:#fff}
+.ib svg{width:21px;height:21px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+
+/* 영상 */
+#vv{justify-content:center}
+.stage{position:relative;width:min(100vw,calc(100vh * 9 / 16));width:min(100vw,calc(100dvh * 9 / 16));aspect-ratio:9/16;overflow:hidden;background:#000}
+.stage video{width:100%;height:100%;object-fit:cover}
+.ctl{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;padding:12px 12px 34px;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,0));transition:opacity .45s}
+.ctl .r{display:flex;gap:10px}
+.stage.idle .ctl{opacity:0;pointer-events:none}
+.big{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1.5px solid rgba(255,255,255,.5);color:#fff;opacity:0;pointer-events:none;transition:opacity .25s}
+.big svg{width:32px;height:32px;margin-left:4px}
+.stage.paused .big{opacity:1;pointer-events:auto}
+.hint{position:absolute;left:50%;bottom:11.5%;transform:translateX(-50%);height:34px;padding:0 14px 0 11px;border-radius:17px;background:rgba(20,13,8,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-size:14.5px;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:6px;transition:opacity .45s}
+.hint svg{width:17px;height:17px}
+.hint.off{opacity:0;pointer-events:none}
+.end{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:10px;padding:90px 14px 8%;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.6) 55%);opacity:0;pointer-events:none;transition:opacity .4s}
+.stage.ended .end{opacity:1;pointer-events:auto}
+.stage.ended .big,.stage.ended .hint{display:none}
+.pri{height:54px;padding:0 24px;border-radius:27px;background:var(--yellow);color:var(--ink);font-size:18.5px;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.sec{height:54px;padding:0 18px;border-radius:27px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.32);color:#fff;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:7px}
+.pri svg,.sec svg{width:20px;height:20px;flex:none}
+
+/* 카드 */
+#cv{background:var(--dark)}
+.cbar{width:100%;max-width:520px;display:flex;align-items:center;justify-content:space-between;padding:calc(10px + env(safe-area-inset-top)) 12px 6px}
+.cbar .ib,.cnav .ib{background:rgba(255,243,224,.1);border-color:rgba(255,243,224,.16)}
+.cnt{font-weight:700;font-size:15px;color:#D9C3AA;padding-right:6px;font-variant-numeric:tabular-nums}
+.cmain{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0}
+.cwrap{width:min(100vw,520px,calc((100vh - 200px) * .8));width:min(100vw,520px,calc((100dvh - 200px) * .8))}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;padding:0 6px}
+.track img{width:100%;height:auto;aspect-ratio:4/5;border-radius:14px;background:#2b1f16;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.cnav{display:flex;align-items:center;justify-content:center;gap:16px;padding:14px 12px 0}
+.cnav .ib:disabled{opacity:.25;cursor:default}
+.swipe{min-width:140px;text-align:center;font-size:14px;color:#D9C3AA;transition:opacity .3s}
+.cend{padding:14px 0 calc(16px + env(safe-area-inset-bottom));transition:opacity .35s}
+.cend.off{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><meta property="og:image" content="https://raraclass.github.io/prep/greek-roman/poster.jpg"><script async src="https://www.googletagmanager.com/gtag/js?id=G-79ELNDPFF3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"granted"});gtag("set","allow_google_signals",false);gtag("set","allow_ad_personalization_signals",false);gtag("config","G-79ELNDPFF3",{content_group:"예습"});</script></head><body>
+<main class="home">
+ <p class="eye">국립중앙박물관에서</p><h1>그리스 로마의 신들을<br><em>곧 직접 만나요</em></h1><p class="sub">조각들은 어떤 이야기를 들려줄까요? 질문을 보며 자유롭게 상상해 보세요. 정답은 수업에서 선생님과 함께 알아봐요.</p>
+ <div class="gates">
+  <button type="button" class="gate" data-go="video">
+   <span class="th"><img src="poster.jpg" alt=""><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg></span><span class="chip">1:34</span></span>
+   <span class="gt"><span class="gl">영상으로 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6L15.5 12l-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gm">음악과 함께 봐요</span></span>
+  </button>
+  <button type="button" class="gate" data-go="cards">
+   <span class="th stack"><img src="c02.jpg" alt=""><img src="c01.jpg" alt=""><span class="chip">13장</span></span>
+   <span class="gt"><span class="gl">카드로 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6L15.5 12l-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gm">한 장씩 넘겨 봐요</span></span>
+  </button>
+ </div>
+ <footer><img src="logo.png" alt="라라클래스">국립중앙박물관 그리스로마 역사탐험대<br>🎨 일부 장면은 AI로 만든 장면이에요</footer>
+</main>
+
+<div class="view" id="vv" role="dialog" aria-modal="true" aria-label="예습 영상" hidden>
+ <div class="stage paused" id="stage">
+  <video id="v" src="prep.mp4" poster="poster.jpg" preload="metadata" playsinline data-cover="4.4"></video>
+  <button type="button" class="big" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg></button>
+  <button type="button" class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>휴대폰 소리를 켜고 들어보세요</button>
+  <div class="ctl"><button type="button" class="ib back" aria-label="처음 화면으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="r"><button type="button" class="ib snd" aria-label="소리 끄기"></button><button type="button" class="ib pp" aria-label="잠깐 멈춤"></button></div></div>
+  <div class="end"><button type="button" class="sec again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.05-4.95M5 4.3v3.4h3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>다시 보기</button><button type="button" class="pri" data-go="cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7.5" y="3.5" width="12" height="15" rx="2.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 7.5v11a2.5 2.5 0 0 0 2.5 2.5h8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>카드로 보기</button></div>
+ </div>
+</div>
+
+<div class="view" id="cv" role="dialog" aria-modal="true" aria-label="예습 카드" hidden>
+ <div class="cbar"><button type="button" class="ib back" aria-label="처음 화면으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="cnt" id="cnt">1 / 13</span></div>
+ <div class="cmain">
+  <div class="cwrap"><div class="track" id="track"><figure><img src="c01.jpg" alt="국립중앙박물관에서 그리스 로마의 신들을 곧 직접 만나요" width="720" height="900" decoding="async"></figure><figure><img src="c02.jpg" alt="질문 1. 옛날 사람들은 왜 신들의 이야기를 만들었을까요?" width="720" height="900" decoding="async"></figure><figure><img src="c03.jpg" alt="질문 1 힌트. 번개가 쳐도 왜 그런지 알 수 없었어요. 그 까닭을 누구에게서 찾았을까요?" width="720" height="900" decoding="async"></figure><figure><img src="c04.jpg" alt="질문 2. 신인데 왜 사람처럼 싸우고 질투할까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c05.jpg" alt="질문 2 힌트. 신들의 조각은 사람과 똑같이 생겼어요. 누구를 보고 신을 상상했을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c06.jpg" alt="질문 3. 전쟁에서 이긴 로마는 왜 진 나라를 따라 했을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c07.jpg" alt="질문 3 힌트. 로마는 그리스의 신들을 받아들였어요. 이긴 나라가 모든 것에서 더 뛰어날까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c08.jpg" alt="질문 4. 백성이 좋아하던 지도자를 귀족들은 왜 미워했을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c09.jpg" alt="질문 4 힌트. 카이사르는 평민을 돕는 일을 많이 했어요. 그러자 귀족들의 힘은 어떻게 됐을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c10.jpg" alt="질문 5. 세상을 떠난 사람을 왜 조각으로 남겼을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c11.jpg" alt="질문 5 힌트. 보드게임을 하는 모습을 새긴 것도 있어요. 가족은 무엇을 기억하고 싶었을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c12.jpg" alt="부모님을 위한 배경지식 한눈에 보는 그리스 로마" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c13.jpg" alt="박물관에 가면 꼭 한번 찾아보기로 해요 정답도, 더 많은 유물도 선생님과 함께 만나요" width="720" height="900" decoding="async" loading="lazy"></figure></div></div>
+  <div class="cnav"><button type="button" class="ib prev" aria-label="이전 카드" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="swipe" id="swipe">옆으로 넘겨 보세요</span><button type="button" class="ib next" aria-label="다음 카드"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  <div class="cend off" id="cend"><button type="button" class="pri" data-go="video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg>영상으로 보기</button></div>
+ </div>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const send = (n, p) => { try { window.gtag && gtag("event", n, p || {}); } catch (e) {} };
+const vv = $("#vv"), cv = $("#cv"), st = $("#stage"), v = $("#v"), track = $("#track"), cnt = $("#cnt"), cend = $("#cend"), sw = $("#swipe");
+const hint = $(".hint"), snd = $(".snd"), pp = $(".pp"), prev = $(".prev"), next = $(".next");
+const cover = +v.dataset.cover || 4.4, N = track.children.length;
+const IC = {
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>',
+  on: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>',
+  off: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>'
+};
+let done = false, cdone = false, heard = false, hintGone = false, idleT = 0, cur = 0;
+const lock = on => document.documentElement.classList.toggle("lock", on);
+
+/* 영상: 문을 누르면 소리와 함께 재생. 단추는 재생 중 몇 초 뒤 숨고, 화면을 만지면 다시 나와요 */
+function ui() {
+  st.classList.toggle("paused", v.paused && !v.ended);
+  st.classList.toggle("ended", v.ended);
+  pp.innerHTML = v.paused ? IC.play : IC.pause; pp.setAttribute("aria-label", v.paused ? "이어 보기" : "잠깐 멈춤");
+  if (snd) { snd.innerHTML = v.muted ? IC.off : IC.on; snd.setAttribute("aria-label", v.muted ? "소리 켜기" : "소리 끄기"); }
+  if (hint) hint.classList.toggle("off", hintGone || v.currentTime >= cover || v.ended);
+  if (v.paused) { st.classList.remove("idle"); clearTimeout(idleT); }
+}
+function wake(ms) { st.classList.remove("idle"); clearTimeout(idleT); if (!v.paused) idleT = setTimeout(() => { if (!v.paused) st.classList.add("idle"); }, ms || 2500); }
+function play(sound) {
+  if (sound) v.muted = false;
+  const p = v.play();
+  const ok = () => { if (!v.muted) heard = true; };
+  if (p && p.then) p.then(ok, () => { if (!v.muted) { v.muted = true; v.play().catch(() => {}); } ui(); });
+  else ok();
+}
+function unmute() {
+  if (!heard) { send("prep_sound_on"); if (!v.ended) v.currentTime = 0; }
+  play(true);
+}
+["play", "pause", "ended", "volumechange", "seeked"].forEach(e => v.addEventListener(e, ui));
+v.addEventListener("play", () => wake());
+v.addEventListener("timeupdate", () => {
+  if (!hintGone && v.currentTime >= cover) { hintGone = true; ui(); }
+  if (!done && v.duration && v.currentTime >= v.duration * .95) { done = true; send("prep_complete"); }
+});
+v.addEventListener("click", () => { if (v.ended) return; if (v.muted && !heard) unmute(); else if (v.paused) play(false); else v.pause(); wake(); });
+st.addEventListener("pointerdown", () => wake());
+$(".big").addEventListener("click", () => { if (v.muted && !heard) unmute(); else play(false); wake(); });
+pp.addEventListener("click", () => { if (v.paused) play(false); else v.pause(); wake(); });
+if (snd) snd.addEventListener("click", () => { if (v.muted) unmute(); else v.muted = true; wake(); });
+if (hint) hint.addEventListener("click", () => { if (v.muted) unmute(); hintGone = true; ui(); });
+$(".again").addEventListener("click", () => { v.currentTime = 0; play(true); wake(); });
+
+/* 카드: 옆으로 한 장씩 */
+function onScroll() {
+  const w = track.clientWidth || 1, i = Math.max(0, Math.min(N - 1, Math.round(track.scrollLeft / w)));
+  cur = i; cnt.textContent = (i + 1) + " / " + N; prev.disabled = i === 0; next.disabled = i === N - 1;
+  if (i > 0) sw.style.opacity = 0;
+  if (i === N - 1) { cend.classList.remove("off"); if (!cdone) { cdone = true; send("prep_cards_end"); } }
+}
+track.addEventListener("scroll", () => requestAnimationFrame(onScroll), { passive: true });
+function step(d) { const w = track.clientWidth || 1; track.scrollTo({ left: Math.max(0, Math.min(N - 1, cur + d)) * w, behavior: "smooth" }); }
+prev.addEventListener("click", () => step(-1));
+next.addEventListener("click", () => step(1));
+
+/* 두 문: 주소는 그대로 두고 뒤로 가기만 받아요 (페이지 조회 수가 늘지 않게) */
+function hideAll() { if (!vv.hidden) v.pause(); vv.hidden = true; cv.hidden = true; lock(false); }
+function show(name, gesture) {
+  if (name !== "video" && !vv.hidden) v.pause();
+  vv.hidden = name !== "video"; cv.hidden = name !== "cards"; lock(true);
+  if (name === "video") { if (v.ended) v.currentTime = 0; play(gesture); ui(); wake(4000); send("prep_video_open"); }
+  else { onScroll(); send("prep_cards_open"); }
+}
+const inside = () => !!(history.state && history.state.p);
+function go(name) { if (inside()) history.replaceState({ p: name }, ""); else history.pushState({ p: name }, ""); show(name, true); }
+function home() { if (inside()) history.back(); else hideAll(); }
+document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => go(b.dataset.go)));
+document.querySelectorAll(".view .back").forEach(b => b.addEventListener("click", home));
+window.addEventListener("popstate", e => { const p = e.state && e.state.p; if (p === "video" || p === "cards") show(p, false); else hideAll(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && (!vv.hidden || !cv.hidden)) home();
+  if (!cv.hidden && (e.key === "ArrowRight" || e.key === "ArrowLeft")) step(e.key === "ArrowRight" ? 1 : -1);
+});
+if (inside()) history.replaceState(null, "");
+ui();
+}
+</script></body></html>
