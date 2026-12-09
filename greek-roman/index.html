@@ -20,8 +20,8 @@ svg{display:block}
 .home{max-width:520px;margin:0 auto;padding:calc(32px + env(safe-area-inset-top)) 18px 0}
 .eye{font-weight:700;font-size:16px;color:var(--brown)}
 h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin-top:4px;text-wrap:balance}
-.sub{margin-top:12px}
-.gates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.sub{margin-top:12px;font-size:15px}   /* 12/9 밤 사용자: 조금 더 작게 */
+.gates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}   /* 12/9 밤 사용자: 문 위아래 여백을 조금 더 */
 .gate{display:block;width:100%;text-align:left;background:var(--accent);border-radius:22px;overflow:hidden;box-shadow:0 4px 16px rgba(160,65,20,.26);transition:transform .15s}
 .gate:active{transform:scale(.97)}
 .gate>span{display:block}
@@ -38,9 +38,9 @@ h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin-top:4px;text-wra
 .gl{font-size:clamp(16px,4.6vw,19px);line-height:1.25;display:flex;align-items:center;gap:2px;white-space:nowrap}
 .gl{color:#fff}.gl svg{width:15px;height:15px;flex:none;color:#fff}
 .gm{display:block;font-size:13.5px;color:#fff;margin-top:3px;line-height:1.35}
-footer{padding:34px 0 calc(44px + env(safe-area-inset-bottom));text-align:center;font-size:14px;color:#6E5645}
+footer{padding:46px 0 calc(44px + env(safe-area-inset-bottom));text-align:center;font-size:14px;color:#6E5645}
 footer img{width:140px;margin:0 auto 12px}
-footer .ai{display:block;margin-top:3px;font-size:12px;line-height:1.5}   /* 12/9 밤 사용자: AI 안내 줄은 조금 더 작게 */
+footer .ai{display:block;margin-top:3px;font-size:12px;line-height:1.5;color:var(--mute)}   /* 12/9 밤 사용자: AI 안내 줄은 작게, ※로, 눈길이 덜 가게 */
 
 /* 들어간 화면 (어두운 극장) */
 .view{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;background:#000;color:#FFF3E0}
@@ -99,7 +99,7 @@ footer .ai{display:block;margin-top:3px;font-size:12px;line-height:1.5}   /* 12/
    <span class="gt"><span class="gl">카드로 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6L15.5 12l-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gm">한 장씩 넘겨 봐요</span></span>
   </button>
  </div>
- <footer><img src="logo.png" alt="라라클래스">국립중앙박물관 그리스로마 역사탐험대<small class="ai">🎨 일부 장면은 AI로 만든 장면이에요</small></footer>
+ <footer><img src="logo.png" alt="라라클래스">국립중앙박물관 그리스로마 역사탐험대<small class="ai">※ 일부 장면은 AI로 만든 장면이에요</small></footer>
 </main>
 
 <div class="view" id="vv" role="dialog" aria-modal="true" aria-label="예습 영상" hidden>
