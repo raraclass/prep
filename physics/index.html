@@ -16,13 +16,13 @@ h1,.gl,.pri{font-family:Jalnan,-apple-system,"Apple SD Gothic Neo","Noto Sans KR
 em{font-style:normal;color:var(--accent)}
 svg{display:block}
 
-/* 첫 화면: 두 문 */
+/* 첫 화면: 두 문 (12/9 밤 사용자: 문 아래 글자 칸은 흰색이라 눈에 안 띄어 진한 갈색으로) */
 .home{max-width:520px;margin:0 auto;padding:calc(32px + env(safe-area-inset-top)) 18px 0}
 .eye{font-weight:700;font-size:16px;color:var(--brown)}
 h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin-top:4px;text-wrap:balance}
 .sub{margin-top:12px}
 .gates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
-.gate{display:block;width:100%;text-align:left;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 2px 14px rgba(90,55,25,.14);transition:transform .15s}
+.gate{display:block;width:100%;text-align:left;background:var(--ink);border-radius:22px;overflow:hidden;box-shadow:0 4px 16px rgba(70,40,15,.24);transition:transform .15s}
 .gate:active{transform:scale(.97)}
 .gate>span{display:block}
 .th{position:relative;aspect-ratio:3/4;overflow:hidden;background:#20160f}
@@ -36,8 +36,8 @@ h1{font-size:30px;line-height:1.22;letter-spacing:-.02em;margin-top:4px;text-wra
 .stack>img:nth-child(2){transform:rotate(-5deg) translate(-6%,-1%)}
 .gt{padding:12px 12px 15px}
 .gl{font-size:clamp(16px,4.6vw,19px);line-height:1.25;display:flex;align-items:center;gap:2px;white-space:nowrap}
-.gl svg{width:15px;height:15px;flex:none;color:var(--accent)}
-.gm{display:block;font-size:13.5px;color:var(--mute);margin-top:3px;line-height:1.35}
+.gl{color:#FFF8EA}.gl svg{width:15px;height:15px;flex:none;color:var(--yellow)}
+.gm{display:block;font-size:13.5px;color:#E2CDB4;margin-top:3px;line-height:1.35}
 footer{padding:34px 0 calc(44px + env(safe-area-inset-bottom));text-align:center;font-size:14px;color:#6E5645}
 footer img{width:140px;margin:0 auto 12px}
 
