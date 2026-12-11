@@ -1,0 +1,211 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#FFF8EA">
+<title>자연사탐험대 사전 학습 자료</title><meta name="claude:search" content="국립과천과학관 자연사탐험대 수업에 가기 전에 보는 휴대폰용 예습 페이지예요. 첫 화면에 수업 이름과 “사전 학습 자료”, 표지·카드 그림의 영상·카드 두 문이 있고, 끝나면 다른 쪽으로 넘어가요. 아이보리 바탕에 주황 문, 안쪽은 어두운 화면이에요."><meta name="description" content="국립과천과학관 자연사탐험대 · 수업 전에 아이에게 꼭 보여주세요. 미리 알고 오면 더욱 흥미진진한 시간이 될 거예요."><meta property="og:title" content="자연사탐험대 사전 학습 자료"><meta property="og:description" content="국립과천과학관 자연사탐험대 · 수업 전에 아이에게 꼭 보여주세요. 미리 알고 오면 더욱 흥미진진한 시간이 될 거예요.">
+<!-- 예습 페이지 틀. make_prep.py html 이 %%이름%% 자리를 채워요.
+     2026-12-09 사용자: 첫 화면에 영상·카드 두 문, 들어가면 하나만 보이게, 끝에서 반대쪽 문으로('카드로 보기'/'영상으로 보기'), 소리·멈춤 단추는 몰입을 깨지 않게 -->
+<style>
+/* VOICE 다정하고 또렷하게 · IDEA 박물관 가기 전 두 갈래 문 · PICTURE 첫 화면은 두 문, 들어가면 영상이나 카드 하나만 꽉 차게 · COLOUR 아이보리·짙은 갈색·주황, 안쪽은 어두운 극장 · TYPE 잘난체 + 기본 고딕 · LAYOUT 휴대폰 한 화면 */
+@font-face{font-family:Jalnan;src:url(jalnan.ttf);font-display:swap}
+:root{color-scheme:light;--bg:#FFF8EA;--ink:#3B2A1E;--brown:#7A5238;--mute:#8A6A52;--accent:#C4551F;--tan:#F7E7CC;--yellow:#FFD97A;--dark:#1B120C}
+*{box-sizing:border-box;margin:0;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+html.lock,html.lock body{overflow:hidden}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0;-webkit-user-select:none;user-select:none}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,.gl,.pri{font-family:Jalnan,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-weight:400}
+em{font-style:normal;color:var(--accent)}
+svg{display:block}
+
+/* 첫 화면 (12/9 밤 사용자): 무슨 자료인지 바로 알게 '<수업> 사전 학습 자료'와 "수업 전에 아이에게 꼭 보여주세요. 미리 알고 오면 더욱 흥미진진한 시간이 될 거예요."(사용자 문구).
+   두 문 그림은 원래 표지·카드 그림 (글자 없는 그림은 흥미가 안 생긴다고 12/9 밤 되돌림). 문 아래 줄은 수업 이름 대신 "영상과 카드는 같은 내용이에요. 편한 방법으로 보세요."(사용자 문구). 문 아래 칸은 제목 강조와 같은 주황, AI 안내는 ※로 작게, 문 위아래 여백 넉넉히 */
+.home{max-width:520px;margin:0 auto;padding:calc(26px + env(safe-area-inset-top)) 18px 0}
+.brand{height:24px;width:auto}
+h1{font-size:clamp(24px,7.6vw,30px);line-height:1.22;letter-spacing:-.02em;margin-top:18px;text-wrap:balance}
+.sub{margin-top:12px;font-size:15px;text-wrap:balance}
+.sub b{font-weight:700}
+.gates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.gate{display:block;width:100%;text-align:left;background:var(--accent);border-radius:22px;overflow:hidden;box-shadow:0 4px 16px rgba(160,65,20,.26);transition:transform .15s}
+.gate:active{transform:scale(.97)}
+.gate>span{display:block}
+.th{position:relative;aspect-ratio:3/4;overflow:hidden;background:#20160f}
+.th>img{width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;display:grid;place-items:center;background:rgba(20,13,8,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.play svg{width:26px;height:26px;margin-left:3px}
+.chip{position:absolute;right:8px;bottom:8px;background:rgba(20,13,8,.66);color:#fff;font-size:12.5px;font-weight:700;line-height:1;padding:6px 8px;border-radius:9px;font-variant-numeric:tabular-nums}
+.stack{background:var(--tan)}
+.stack>img{position:absolute;width:70%;height:auto;left:15%;top:13%;border-radius:7px;box-shadow:0 6px 16px rgba(70,40,15,.28)}
+.stack>img:first-child{transform:rotate(7deg) translate(9%,5%)}
+.stack>img:nth-child(2){transform:rotate(-5deg) translate(-6%,-1%)}
+.gt{padding:12px 12px 15px}
+.gl{font-size:clamp(16px,4.6vw,19px);line-height:1.25;display:flex;align-items:center;gap:2px;white-space:nowrap;color:#fff}
+.gl svg{width:15px;height:15px;flex:none;color:#fff}
+.gm{display:block;font-size:13.5px;color:#fff;margin-top:3px;line-height:1.35}
+footer{padding:46px 0 calc(44px + env(safe-area-inset-bottom));text-align:center;font-size:14px;color:#6E5645}
+footer .ai{display:block;margin-top:3px;font-size:12px;line-height:1.5;color:var(--mute)}
+
+/* 들어간 화면 (어두운 극장) */
+.view{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;background:#000;color:#FFF3E0}
+.view[hidden]{display:none}
+.ib{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.26);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);color:#fff}
+.ib svg{width:21px;height:21px;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+
+/* 영상 */
+#vv{justify-content:center}
+.stage{position:relative;width:min(100vw,calc(100vh * 9 / 16));width:min(100vw,calc(100dvh * 9 / 16));aspect-ratio:9/16;overflow:hidden;background:#000}
+.stage video{width:100%;height:100%;object-fit:cover}
+.ctl{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;padding:12px 12px 34px;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,0));transition:opacity .45s}
+.ctl .r{display:flex;gap:10px}
+.stage.idle .ctl{opacity:0;pointer-events:none}
+.big{position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.3);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1.5px solid rgba(255,255,255,.5);color:#fff;opacity:0;pointer-events:none;transition:opacity .25s}
+.big svg{width:32px;height:32px;margin-left:4px}
+.stage.paused .big{opacity:1;pointer-events:auto}
+.hint{position:absolute;left:50%;bottom:11.5%;transform:translateX(-50%);height:34px;padding:0 14px 0 11px;border-radius:17px;background:rgba(20,13,8,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-size:14.5px;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:6px;transition:opacity .45s}
+.hint svg{width:17px;height:17px}
+.hint.off{opacity:0;pointer-events:none}
+.end{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:10px;padding:90px 14px 8%;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.6) 55%);opacity:0;pointer-events:none;transition:opacity .4s}
+.stage.ended .end{opacity:1;pointer-events:auto}
+.stage.ended .big,.stage.ended .hint{display:none}
+.stage.ended .ctl .r{visibility:hidden}
+.pri{height:54px;padding:0 24px;border-radius:27px;background:var(--yellow);color:var(--ink);font-size:18.5px;display:inline-flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 6px 18px rgba(0,0,0,.28)}
+.sec{height:54px;padding:0 18px;border-radius:27px;background:rgba(255,255,255,.14);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.32);color:#fff;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:7px}
+.pri svg,.sec svg{width:20px;height:20px;flex:none}
+
+/* 카드 */
+#cv{background:var(--dark)}
+.cbar{width:100%;max-width:520px;display:flex;align-items:center;justify-content:space-between;padding:calc(10px + env(safe-area-inset-top)) 12px 6px}
+.cbar .ib,.cnav .ib{background:rgba(255,243,224,.1);border-color:rgba(255,243,224,.16)}
+.cnt{font-weight:700;font-size:15px;color:#D9C3AA;padding-right:6px;font-variant-numeric:tabular-nums}
+.cmain{flex:1;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0}
+.cwrap{width:min(100vw,520px,calc((100vh - 200px) * .8));width:min(100vw,520px,calc((100dvh - 200px) * .8))}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;padding:0 6px}
+.track img{width:100%;height:auto;aspect-ratio:4/5;border-radius:14px;background:#2b1f16;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.cnav{display:flex;align-items:center;justify-content:center;gap:16px;padding:14px 12px 0}
+.cnav .ib:disabled{opacity:.25;cursor:default}
+.swipe{min-width:140px;text-align:center;font-size:14px;color:#D9C3AA;transition:opacity .3s}
+.cend{padding:14px 0 calc(16px + env(safe-area-inset-bottom));transition:opacity .35s}
+.cend.off{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style><meta property="og:image" content="https://raraclass.github.io/prep/natural-history/poster.jpg"><script async src="https://www.googletagmanager.com/gtag/js?id=G-79ELNDPFF3"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"granted"});gtag("set","allow_google_signals",false);gtag("set","allow_ad_personalization_signals",false);gtag("config","G-79ELNDPFF3",{content_group:"예습"});</script></head><body>
+<main class="home">
+ <img class="brand" src="logo.png" alt="라라클래스">
+ <h1>자연사탐험대<br><em>사전 학습 자료</em></h1>
+ <p class="sub"><b>수업 전에 아이에게 꼭 보여주세요.</b><br>미리 알고 오면 더욱 흥미진진한 시간이 될 거예요.</p>
+ <div class="gates">
+  <button type="button" class="gate" data-go="video">
+   <span class="th"><img src="poster.jpg" alt=""><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg></span><span class="chip">1:44</span></span>
+   <span class="gt"><span class="gl">영상으로 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6L15.5 12l-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gm">음악과 함께 봐요</span></span>
+  </button>
+  <button type="button" class="gate" data-go="cards">
+   <span class="th stack"><img src="c02.jpg" alt=""><img src="c01.jpg" alt=""><span class="chip">13장</span></span>
+   <span class="gt"><span class="gl">카드로 보기<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6L15.5 12l-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="gm">한 장씩 넘겨 봐요</span></span>
+  </button>
+ </div>
+ <footer>영상과 카드는 같은 내용이에요. 편한 방법으로 보세요.<small class="ai">※ 일부 장면은 AI로 만든 장면이에요</small></footer>
+</main>
+
+<div class="view" id="vv" role="dialog" aria-modal="true" aria-label="사전 학습 영상" hidden>
+ <div class="stage paused" id="stage">
+  <video id="v" src="prep.mp4" poster="poster.jpg" preload="metadata" playsinline data-cover="4.4"></video>
+  <button type="button" class="big" aria-label="재생"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg></button>
+  <button type="button" class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.6 6a8.6 8.6 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>휴대폰 소리를 켜고 들어보세요</button>
+  <div class="ctl"><button type="button" class="ib back" aria-label="처음 화면으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="r"><button type="button" class="ib snd" aria-label="소리 끄기"></button><button type="button" class="ib pp" aria-label="잠깐 멈춤"></button></div></div>
+  <div class="end"><button type="button" class="sec again"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.05-4.95M5 4.3v3.4h3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>다시 보기</button><button type="button" class="pri" data-go="cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7.5" y="3.5" width="12" height="15" rx="2.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4.5 7.5v11a2.5 2.5 0 0 0 2.5 2.5h8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>카드로 보기</button></div>
+ </div>
+</div>
+
+<div class="view" id="cv" role="dialog" aria-modal="true" aria-label="사전 학습 카드" hidden>
+ <div class="cbar"><button type="button" class="ib back" aria-label="처음 화면으로"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="cnt" id="cnt">1 / 13</span></div>
+ <div class="cmain">
+  <div class="cwrap"><div class="track" id="track"><figure><img src="c01.jpg" alt="46억 년 전부터 지금까지 지구에는 그동안 누가 살아왔을까요?" width="720" height="900" decoding="async"></figure><figure><img src="c02.jpg" alt="질문 1. 우리가 숨 쉬는 산소는 처음에 어디서 생겼을까요?" width="720" height="900" decoding="async"></figure><figure><img src="c03.jpg" alt="질문 1 힌트. 남세균이 만든 돌, 스트로마톨라이트예요. 햇빛을 받은 남세균은 무엇을 내보냈을까요?" width="720" height="900" decoding="async"></figure><figure><img src="c04.jpg" alt="질문 2. 바닥을 기어 다니는 동물은 어떻게 몸을 지켰을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c05.jpg" alt="질문 2 힌트. 삼엽충은 등에만 단단한 껍데기가 있었어요. 부드러운 배를 지키려면 몸을 어떻게 할까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c06.jpg" alt="질문 3. 크고 힘센 공룡들은 왜 사라졌을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c07.jpg" alt="질문 3 힌트. 공룡이 살던 때, 거대한 운석이 떨어졌어요. 운석이 떨어지면 하늘은 어떻게 될까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c08.jpg" alt="질문 4. 꽁꽁 언 땅에서 동물들은 어떻게 추위를 견뎠을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c09.jpg" alt="질문 4 힌트. 긴털매머드는 코끼리보다 귀가 작았어요. 귀가 작으면 추위에 왜 좋을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c10.jpg" alt="질문 5. 사람의 손은 어떻게 도구를 만들었을까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c11.jpg" alt="질문 5 힌트. 사람의 엄지손가락은 침팬지보다 길어요. 엄지가 길면 손으로 무엇이 더 쉬워질까요?" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c12.jpg" alt="부모님을 위한 배경지식 한눈에 보는 지구 생물의 역사" width="720" height="900" decoding="async" loading="lazy"></figure><figure><img src="c13.jpg" alt="과학관에 가면 꼭 한번 찾아보기로 해요 정답도, 더 많은 화석도 선생님과 함께 만나요" width="720" height="900" decoding="async" loading="lazy"></figure></div></div>
+  <div class="cnav"><button type="button" class="ib prev" aria-label="이전 카드" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="swipe" id="swipe">옆으로 넘겨 보세요</span><button type="button" class="ib next" aria-label="다음 카드"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+  <div class="cend off" id="cend"><button type="button" class="pri" data-go="video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg>영상으로 보기</button></div>
+ </div>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const send = (n, p) => { try { window.gtag && gtag("event", n, p || {}); } catch (e) {} };
+const vv = $("#vv"), cv = $("#cv"), st = $("#stage"), v = $("#v"), track = $("#track"), cnt = $("#cnt"), cend = $("#cend"), sw = $("#swipe");
+const hint = $(".hint"), snd = $(".snd"), pp = $(".pp"), prev = $(".prev"), next = $(".next");
+const cover = +v.dataset.cover || 4.4, N = track.children.length;
+const IC = {
+  play: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8a1 1 0 0 0 1.53.85l10-6.4a1 1 0 0 0 0-1.7l-10-6.4A1 1 0 0 0 8 5.6z" fill="currentColor"/></svg>',
+  pause: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1.2" fill="currentColor"/></svg>',
+  on: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>',
+  off: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>'
+};
+let done = false, cdone = false, heard = false, hintGone = false, idleT = 0, cur = 0;
+const lock = on => document.documentElement.classList.toggle("lock", on);
+
+/* 영상: 문을 누르면 소리와 함께 재생. 단추는 재생 중 몇 초 뒤 숨고, 화면을 만지면 다시 나와요 */
+function ui() {
+  st.classList.toggle("paused", v.paused && !v.ended);
+  st.classList.toggle("ended", v.ended);
+  pp.innerHTML = v.paused ? IC.play : IC.pause; pp.setAttribute("aria-label", v.paused ? "이어 보기" : "잠깐 멈춤");
+  if (snd) { snd.innerHTML = v.muted ? IC.off : IC.on; snd.setAttribute("aria-label", v.muted ? "소리 켜기" : "소리 끄기"); }
+  if (hint) hint.classList.toggle("off", hintGone || v.currentTime >= cover || v.ended);
+  if (v.paused) { st.classList.remove("idle"); clearTimeout(idleT); }
+}
+function wake(ms) { st.classList.remove("idle"); clearTimeout(idleT); if (!v.paused) idleT = setTimeout(() => { if (!v.paused) st.classList.add("idle"); }, ms || 2500); }
+function play(sound) {
+  if (sound) v.muted = false;
+  const p = v.play();
+  const ok = () => { if (!v.muted) heard = true; };
+  if (p && p.then) p.then(ok, () => { if (!v.muted) { v.muted = true; v.play().catch(() => {}); } ui(); });
+  else ok();
+}
+function unmute() {
+  if (!heard) { send("prep_sound_on"); if (!v.ended) v.currentTime = 0; }
+  play(true);
+}
+["play", "pause", "ended", "volumechange", "seeked"].forEach(e => v.addEventListener(e, ui));
+v.addEventListener("play", () => wake());
+v.addEventListener("timeupdate", () => {
+  if (!hintGone && v.currentTime >= cover) { hintGone = true; ui(); }
+  if (!done && v.duration && v.currentTime >= v.duration * .95) { done = true; send("prep_complete"); }
+});
+v.addEventListener("click", () => { if (v.ended) return; if (v.muted && !heard) unmute(); else if (v.paused) play(false); else v.pause(); wake(); });
+st.addEventListener("pointerdown", () => wake());
+$(".big").addEventListener("click", () => { if (v.muted && !heard) unmute(); else play(false); wake(); });
+pp.addEventListener("click", () => { if (v.paused) play(false); else v.pause(); wake(); });
+if (snd) snd.addEventListener("click", () => { if (v.muted) unmute(); else v.muted = true; wake(); });
+if (hint) hint.addEventListener("click", () => { if (v.muted) unmute(); hintGone = true; ui(); });
+$(".again").addEventListener("click", () => { v.currentTime = 0; play(true); wake(); });
+
+/* 카드: 옆으로 한 장씩 */
+function onScroll() {
+  const w = track.clientWidth || 1, i = Math.max(0, Math.min(N - 1, Math.round(track.scrollLeft / w)));
+  cur = i; cnt.textContent = (i + 1) + " / " + N; prev.disabled = i === 0; next.disabled = i === N - 1;
+  if (i > 0) sw.style.opacity = 0;
+  if (i === N - 1) { cend.classList.remove("off"); if (!cdone) { cdone = true; send("prep_cards_end"); } }
+}
+track.addEventListener("scroll", () => requestAnimationFrame(onScroll), { passive: true });
+function step(d) { const w = track.clientWidth || 1; track.scrollTo({ left: Math.max(0, Math.min(N - 1, cur + d)) * w, behavior: "smooth" }); }
+prev.addEventListener("click", () => step(-1));
+next.addEventListener("click", () => step(1));
+
+/* 두 문: 주소는 그대로 두고 뒤로 가기만 받아요 (페이지 조회 수가 늘지 않게) */
+function hideAll() { if (!vv.hidden) v.pause(); vv.hidden = true; cv.hidden = true; lock(false); }
+function show(name, gesture) {
+  if (name !== "video" && !vv.hidden) v.pause();
+  vv.hidden = name !== "video"; cv.hidden = name !== "cards"; lock(true);
+  if (name === "video") { if (v.ended) v.currentTime = 0; play(gesture); ui(); wake(4000); send("prep_video_open"); }
+  else { onScroll(); send("prep_cards_open"); }
+}
+const inside = () => !!(history.state && history.state.p);
+function go(name) { if (inside()) history.replaceState({ p: name }, ""); else history.pushState({ p: name }, ""); show(name, true); }
+function home() { if (inside()) history.back(); else hideAll(); }
+document.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => go(b.dataset.go)));
+document.querySelectorAll(".view .back").forEach(b => b.addEventListener("click", home));
+window.addEventListener("popstate", e => { const p = e.state && e.state.p; if (p === "video" || p === "cards") show(p, false); else hideAll(); });
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && (!vv.hidden || !cv.hidden)) home();
+  if (!cv.hidden && (e.key === "ArrowRight" || e.key === "ArrowLeft")) step(e.key === "ArrowRight" ? 1 : -1);
+});
+if (inside()) history.replaceState(null, "");
+ui();
+}
+</script></body></html>
